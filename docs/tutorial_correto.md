@@ -68,7 +68,7 @@ git push -u origin main
 ## 5. Configurar Google OAuth
 
 1. Acesse o Google Cloud Console em[ https://console.cloud.google.com/]([https://console.cloud.google.com/]()), crie ou selecione um projeto.
-2. No Google Cloud Console, digite no campo de pesquisa: **Google Auth Platform, e clique quando** carregar esta opção.
+2. No Google Cloud Console, digite no campo de pe   squisa: **Google Auth Platform, e clique quando** carregar esta opção.
 3. No painel esquerdo do Google Auth Platform, clique em **Branding.** Adicione nome, contato e domínio, conforme exigido. No painel esquerdo, clique em **Audience**, selecione público externo e adicione usuários de teste enquanto o aplicativo estiver em modo de teste.
 4. Em **Clients**, crie um **OAuth Client ID** do tipo **Web application**.
 5. ✅Em **Authorized redirect URIs**, adicione exatamente a URL a seguir trocando `ID-SEU-PROJETO` pelo correspondente do projeto Supabase): `https://SEU-PROJETO.supabase.co/auth/v1/callback`.
