@@ -3,3 +3,12 @@ dist/
 !.env.example
 .vercel/
 .DS_Store
+
+# Arquivos locais e segredos
+.env
+.env.local
+.env.*.local
+
+# Resultados dos testes
+test-results/
+playwright-report/
