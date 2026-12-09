@@ -12,3 +12,5 @@ dist/
 # Resultados dos testes
 test-results/
 playwright-report/
+.vercel
+.env*
