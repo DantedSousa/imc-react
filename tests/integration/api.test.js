@@ -89,9 +89,15 @@ test('rejeita dados inválidos', async () => {
 });
 
 test('regressão HTTP: IMC 25 deve ser Sobrepeso', async () => {
-  await comServidor(async base => {
-    const resposta = await post(base, { peso: 100, altura: 2 });
-    assert.equal(resposta.status, 200);
-    assert.deepEqual(await resposta.json(), { imc: 25, situacao: 'Sobrepeso' });
+  const response = await fetch(`${baseURL}/api/imc`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ peso: 100, altura: 2 })
+  });
+
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), {
+    imc: 25,
+    situacao: 'Sobrepeso'
   });
 });
